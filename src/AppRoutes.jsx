@@ -3,7 +3,7 @@ import { useState } from "react";
 import App from "./App.jsx";
 import Details from "./Details.jsx";
 
-function Main() {
+function AppRoutes() {
   const [darkMode, setDarkMode] = useState(true);
 
   return (
@@ -22,4 +22,4 @@ function Main() {
   );
 }
 
-export default Main;
+export default AppRoutes;
